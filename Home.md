@@ -18,31 +18,31 @@
 ./munch.o dance
 ```
 
-Logo:
+## Logo:
 - Display our logo in ascii art
 ```sh
 ./munch.o logo
 ```
 
-Text:
+## Text:
 - Sends a text message from a Miami number
 ```sh
 ./munch.o text
 ```
 
-Name Servers:
+## Name Servers:
 - Show current name servers
 ```sh
 ./munch.o ns
 ```
 
-IP:
+## IP:
 - Shows IP address
 ```sh
 ./munch.o ip
 ```
 
-Operating System:
+## Operating System:
 - Checks Operating System & Architecture
 ```sh
 ./munch.o os

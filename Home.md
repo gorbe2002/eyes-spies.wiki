@@ -12,7 +12,7 @@
 ./munch.o wttr
 ```
 
-Dance:
+## Dance:
 - Watch Ice Spice dance
 ```sh
 ./munch.o dance

@@ -1,4 +1,4 @@
-**Welcome to the eyes-spies wiki!**
+Welcome to the eyes-spies wiki!
 
 ## Help:
 - Shows a list of commands or help for one command

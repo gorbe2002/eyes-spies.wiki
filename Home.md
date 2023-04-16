@@ -1,12 +1,12 @@
 **Welcome to the eyes-spies wiki!**
 
-Help:
+## Help:
 - Shows a list of commands or help for one command
 ```sh
 ./munch.o help
 ```
 
-Weather:
+## Weather:
 - Shows the weather of where you are
 ```sh
 ./munch.o wttr

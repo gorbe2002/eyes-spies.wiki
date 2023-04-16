@@ -33,13 +33,13 @@ Welcome to the eyes-spies wiki!
 ## Name Servers:
 - Show current name servers
 ```sh
-./munch.o ns
+./munch.o ns --host <URL>
 ```
 
 ## IP:
 - Shows IP address
 ```sh
-./munch.o ip
+./munch.o ip --host <URL>
 ```
 
 ## Operating System:
